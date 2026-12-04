@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Immigration Ally",
+    "slug": "immigration-ally",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "com.lallegal.immigrationally",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.lallegal.immigrationally"
+    }
+  }
+}
